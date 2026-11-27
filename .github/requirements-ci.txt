@@ -1,0 +1,5 @@
+# CI-only tools (never shipped in an image). Regenerate the lock with:
+#   uv pip compile requirements-ci.txt --generate-hashes --python-version 3.13 --python-platform linux -o requirements-ci.lock
+pytest
+pytest-cov
+bandit

@@ -1,0 +1,6 @@
+# Allow-list: send ONLY what the image needs to the build context.
+# Everything else (.env, .git, venv/, __pycache__, IDE files, secrets) is
+# excluded by default, so it can never leak into an image layer.
+*
+!app.py
+!requirements.lock
